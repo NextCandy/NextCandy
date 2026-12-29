@@ -5,9 +5,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=4686c2eca68b">
-  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=ef3f2106acaa">
-  <img alt="Live source repository signals" src="assets/dashboard-light.svg?v=ef3f2106acaa" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=0d87ba3a00a5">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=6165a00baa5f">
+  <img alt="Live source repository signals" src="assets/dashboard-light.svg?v=6165a00baa5f" width="100%">
 </picture>
 
 <picture>
